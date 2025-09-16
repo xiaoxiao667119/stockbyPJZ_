@@ -20,7 +20,7 @@ struct ContentView: View {
                 .environmentObject(portfolioService)
                 .tabItem {
                     Image(systemName: "chart.line.uptrend.xyaxis")
-                    Text("市5场")
+                    Text("市566场")
                 }
                 .tag(0)
             
